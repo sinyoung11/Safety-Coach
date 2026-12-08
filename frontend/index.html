@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="ko">
+<head><meta charset="utf-8"><title>안전사고 초기대응코치</title></head>
+<body>
+  <p><strong>응급 상황에서는 119 신고를 우선하세요</strong></p>
+  <textarea id="t" maxlength="500"></textarea>
+  <button onclick="go()">조치 확인</button>
+  <pre id="out"></pre>
+  <script>
+    async function go() {
+      const r = await fetch("http://127.0.0.1:8000/triage", {
+        method: "POST",
+        headers: {"Content-Type": "application/json"},
+        body: JSON.stringify({text: document.getElementById("t").value})
+      });
+      document.getElementById("out").textContent = JSON.stringify(await r.json(), null, 2);
+    }
+  </script>
+</body></html>

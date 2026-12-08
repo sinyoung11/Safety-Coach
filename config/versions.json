@@ -1,0 +1,9 @@
+{
+  "model": "",
+  "embedding_model": "Qwen/Qwen3-Embedding-0.6B",
+  "prompt_version": "v0.1",
+  "risk_rules_version": "0.0.0-draft",
+  "msds_snapshot_date": "",
+  "manual_snapshot_date": "",
+  "substances": []
+}
