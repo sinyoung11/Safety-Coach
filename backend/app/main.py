@@ -39,7 +39,7 @@ def triage(inp: UserInput):
 @app.post("/coach", response_model=CoachResponse)
 def coach(inp: UserInput):
     t0 = time.perf_counter()
-    result = run_coach(inp)
+    result = run_coach(inp, retriever=_retriever)
     log_event("/coach", result.status, [], (time.perf_counter() - t0) * 1000, inp.text)
     return result
 

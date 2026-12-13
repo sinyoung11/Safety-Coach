@@ -7,6 +7,7 @@ class SourceRef(BaseModel):
     section: str              # 항목명
     revised_date: Optional[str] = None   # 개정일 (없으면 수집일)
     url: Optional[str] = None
+    text: Optional[str] = None   
 
 class UserInput(BaseModel):
     text: str = Field(..., max_length=500)         # R01: 500자 이내

@@ -73,3 +73,11 @@ def test_ingestion_excluded_and_source_fields():
     assert all(h.chunk["route"] != "ingestion" for h in r.hits)
     for c in rt.chunks:
         assert c["source_id"] and c["doc_name"] and c["revised_date"]
+
+
+def test_conditional_excluded_by_default():
+    from app.retrieval.search import Retriever
+    rt = Retriever(use_dense=False)
+    r = rt.search("염산이 손등에 튀었어요", top_k=30)
+    assert r.hits
+    assert all(not h.chunk.get("conditional") for h in r.hits)

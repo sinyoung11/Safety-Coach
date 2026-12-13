@@ -60,3 +60,16 @@ def test_pipe_separated_sentences():
     cs = chunks_from_xml(xml, "염산", "7647-01-0", "2025-11-25")
     assert [c["text"] for c in cs] == ["오염된 의류를 벗으시오.", "긴급 의료조치를 받으시오.",
                                         "오염지역을 격리하시오."]
+
+
+from app.retrieval.ingest_api import is_conditional
+
+
+def test_conditional_flag():
+    assert is_conditional("액화가스에 접촉한 경우 미지근한 물로 녹이시오.")
+    assert is_conditional("호흡하지 않는 경우 인공호흡을 실시하시오.")
+    assert not is_conditional("피부를 물로 씻으시오.")
+    xml = ("<r><item><lev>1</lev><msdsItemNameKor>나.피부에 접촉했을 때</msdsItemNameKor>"
+           "<itemDetail>피부를 물로 씻으시오.|액화가스에 접촉한 경우 녹이시오.</itemDetail></item></r>")
+    cs = chunks_from_xml(xml, "염산", "7647-01-0", "2025-11-25")
+    assert [c["conditional"] for c in cs] == [False, True]

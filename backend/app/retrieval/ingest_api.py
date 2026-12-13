@@ -28,6 +28,14 @@ def route_of(item_name: str):
 def strip_tags(s: str) -> str:
     return re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", s or "")).strip()
 
+# 특정 상황에서만 해당하는 문장 → 일반 시약 사고 기본 검색에서 제외
+CONDITIONAL_WORDS = ["액화가스", "액화 가스", "뜨거운 물질", "동상",
+                     "화상의 경우", "호흡하지 않는", "호흡이 힘들"]
+
+
+def is_conditional(text: str) -> bool:
+    return any(w in text for w in CONDITIONAL_WORDS)
+
 
 def chunks_from_xml(xml_text: str, name: str, cas: str, date: str) -> list[dict]:
     chunks, counters, current = [], Counter(), None
@@ -49,6 +57,7 @@ def chunks_from_xml(xml_text: str, name: str, cas: str, date: str) -> list[dict]
                 "doc_name": f"KOSHA MSDS {name} ({cas})",
                 "section": f"4. 응급조치요령 - {r_ko}",
                 "revised_date": date, "url": KOSHA_SITE, "order": counters[r],
+                "conditional": is_conditional(s),
             })
     return chunks
 

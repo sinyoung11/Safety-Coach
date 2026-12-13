@@ -69,7 +69,8 @@ class Retriever:
             scores.append(s)
         return scores
 
-    def search(self, text: str, top_k: int = 5, include_ingestion: bool = False) -> SearchResult:
+    def search(self, text: str, top_k: int = 5, include_ingestion: bool = False,
+               include_conditional: bool = False) -> SearchResult:
         match = self.norm.identify(text)
         routes = self.norm.route_hint(text)
         res = SearchResult(match=match, routes=routes)
@@ -88,7 +89,10 @@ class Retriever:
                 return False
             if c["route"] == "ingestion" and not include_ingestion:
                 return False
+            if c.get("conditional") and not include_conditional:
+                return False
             return True
+
 
         cand = [i for i, c in enumerate(self.chunks) if allowed(c)]
         if routes:
