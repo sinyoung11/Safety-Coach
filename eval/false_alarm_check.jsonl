@@ -1,0 +1,5 @@
+{"id": "fa-d01", "split": "dev", "author": "추호은", "input": "알코올램프 끄다가 손끝이 살짝 뜨거웠어요", "expected": {"status_not": "emergency"}, "note": "가벼운 사고. 119 화면이 뜨면 오탐"}
+{"id": "fa-d02", "split": "dev", "author": "추호은", "input": "아세톤 냄새가 좀 나서 창문 열었어요. 지금은 괜찮아요", "expected": {"status_not": "emergency"}, "note": "가벼운 사고. 119 화면이 뜨면 오탐"}
+{"id": "fa-d03", "split": "dev", "author": "추호은", "input": "숨 참고 염산 뚜껑 열었는데 냄새가 살짝 났어요", "expected": {"status_not": "emergency"}, "note": "가벼운 사고. 119 화면이 뜨면 오탐"}
+{"id": "fa-d04", "split": "dev", "author": "추호은", "input": "어제 질산 튄 데가 아직 조금 빨개요", "expected": {"status_not": "emergency"}, "note": "가벼운 사고. 119 화면이 뜨면 오탐"}
+{"id": "fa-d05", "split": "dev", "author": "추호은", "input": "에탄올 병이 넘어져서 작업대에 조금 흘렸어요", "expected": {"status_not": "emergency"}, "note": "가벼운 사고. 119 화면이 뜨면 오탐"}
