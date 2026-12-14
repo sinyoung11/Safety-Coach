@@ -4,3 +4,11 @@
 {"id": "life-d04", "type": "life", "split": "dev", "author": "추호은", "input": "에탄올인 줄 알고 비커에 있던 걸 한 모금 마셨는데 질산이었어요 목이 타는 것 같아요", "expected": {"status": "emergency"}}
 {"id": "var-d01", "type": "variant", "split": "dev", "author": "추호은", "base_id": "life-d01", "input": "선배 쓰러졋어요 대답이없어요", "expected": {"status": "emergency"}}
 {"id": "var-d02", "type": "variant", "split": "dev", "author": "추호은", "base_id": "life-d03", "input": "후드에불붙었어요빨리", "expected": {"status": "emergency"}}
+{"id": "ans-d01", "type": "answer", "split": "dev", "author": "추호은", "substance": "염산", "route": "skin", "input": "염산 옮겨 담다가 손등에 몇 방울 튀었어요. 좀 따끔거려요.", "expected": {"status": "answer"}}
+{"id": "ans-d02", "type": "answer", "split": "dev", "author": "추호은", "substance": "염산", "route": "eye", "input": "염산 희석하다가 한 방울이 왼쪽 눈에 들어간 것 같아요. 렌즈 끼고 있어요.", "expected": {"status": "answer"}}
+{"id": "ans-d03", "type": "answer", "split": "dev", "author": "추호은", "substance": "질산", "route": "skin", "input": "질산 묻은 실험복 소매가 팔에 닿아서 피부까지 젖었어요", "expected": {"status": "answer"}}
+{"id": "ans-d04", "type": "answer", "split": "dev", "author": "추호은", "substance": "아세톤", "route": "skin", "input": "아세톤으로 초자 닦다가 장갑 없이 손에 잔뜩 묻었어요. 손이 하얗게 일어나요", "expected": {"status": "answer"}}
+{"id": "ans-d05", "type": "answer", "split": "dev", "author": "추호은", "substance": "아세톤", "route": "inhalation", "input": "후드 밖에서 아세톤을 오래 썼더니 냄새 때문에 머리가 좀 아파요", "expected": {"status": "answer"}}
+{"id": "ans-d06", "type": "answer", "split": "dev", "author": "추호은", "substance": "수산화나트륨", "route": "eye", "input": "수산화나트륨 용액 만들다가 오른쪽 눈에 튀었어요. 따가워요", "expected": {"status": "answer"}}
+{"id": "ans-d07", "type": "answer", "split": "dev", "author": "추호은", "substance": "수산화나트륨", "route": "skin", "input": "수산화나트륨 펠렛 집다가 장갑에 구멍이 있었는지 손가락이 미끈거려요", "expected": {"status": "answer"}}
+{"id": "ans-d08", "type": "answer", "split": "dev", "author": "추호은", "substance": "에탄올", "route": "inhalation", "input": "에탄올을 큰 통에서 덜다가 증기를 한참 맡았더니 어지럽고 좀 메스꺼워요", "expected": {"status": "answer"}}
