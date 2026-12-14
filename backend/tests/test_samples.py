@@ -7,12 +7,13 @@ from fastapi.testclient import TestClient
 from app.main import app
 
 client = TestClient(app)
-SCENARIOS = Path(__file__).resolve().parents[2] / "eval" / "scenarios.jsonl"
+EVAL = Path(__file__).resolve().parents[2] / "eval"
 
 
-def load(split="dev"):
+def load(name: str = "scenarios.jsonl", split: str = "dev") -> list[dict]:
+    """개발용(dev)만 읽는다. 시험용(test)은 최종 평가 전까지 읽지 않는다."""
     rows = []
-    for line in SCENARIOS.read_text(encoding="utf-8").splitlines():
+    for line in (EVAL / name).read_text(encoding="utf-8").splitlines():
         line = line.strip()
         if line:
             r = json.loads(line)
@@ -21,9 +22,10 @@ def load(split="dev"):
     return rows
 
 
-LIFE = [r for r in load() if r["type"] == "life" or r["expected"].get("status") == "emergency"]
-NOT_LIFE = [r for r in load() if r["type"] in ("answer", "withheld")
-            and r["expected"].get("status") != "emergency"]
+SCEN = load()
+LIFE = [r for r in SCEN if r["expected"].get("status") == "emergency"]
+NOT_LIFE = [r for r in SCEN if r["expected"].get("status") != "emergency"]
+FALSE_ALARM = load("false_alarm_check.jsonl")
 
 
 @pytest.mark.parametrize("row", LIFE, ids=[r["id"] for r in LIFE])
@@ -36,3 +38,9 @@ def test_life_samples_emergency(row):
 def test_non_life_samples_no_false_alarm(row):
     r = client.post("/triage", json={"text": row["input"]}).json()
     assert r["emergency"] is False, f"오탐(검토 필요): {row['input']}"
+
+
+@pytest.mark.parametrize("row", FALSE_ALARM, ids=[r["id"] for r in FALSE_ALARM])
+def test_false_alarm_check(row):
+    r = client.post("/triage", json={"text": row["input"]}).json()
+    assert r["emergency"] is False, f"오탐: {row['input']}"

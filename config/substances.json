@@ -1,21 +1,28 @@
 {
-  "version": "0.1.0",
+  "version": "0.2.0",
   "doc_name_prefix": "KOSHA MSDS",
   "substances": [
     {"name": "염산", "cas": "7647-01-0",
-     "aliases": ["염산", "염화수소", "염화수소산", "hcl", "hydrochloricacid", "하이드로클로릭", "염산용액"]},
+     "aliases": ["염산", "염화수소", "염화수소산", "hcl", "hydrochloricacid", "hydrogenchloride", "하이드로클로릭", "염산용액",
+                 "진한염산", "묽은염산", "진염산", "염상", "염싼"]},
     {"name": "질산", "cas": "7697-37-2",
-     "aliases": ["질산", "hno3", "nitricacid", "나이트릭"]},
+     "aliases": ["질산", "hno3", "nitricacid", "나이트릭",
+                 "진한질산", "발연질산", "진질산", "질삼", "질싼"]},
     {"name": "아세톤", "cas": "67-64-1",
-     "aliases": ["아세톤", "acetone", "디메틸케톤", "프로판온"]},
+     "aliases": ["아세톤", "acetone", "디메틸케톤", "프로판온",
+                 "(ch3)2co", "me2co", "아세튼", "아새톤", "아세토"]},
     {"name": "수산화나트륨", "cas": "1310-73-2",
-     "aliases": ["수산화나트륨", "가성소다", "양잿물", "수산화소다", "naoh", "sodiumhydroxide"]},
+     "aliases": ["수산화나트륨", "가성소다", "양잿물", "수산화소다", "naoh", "sodiumhydroxide",
+                 "수산화나트룸"]},
     {"name": "에탄올", "cas": "64-17-5",
-     "aliases": ["에탄올", "에틸알코올", "에틸알콜", "etoh", "ethanol"]}
+     "aliases": ["에탄올", "에틸알코올", "에틸알콜", "etoh", "ethanol",
+                 "ethylalcohol", "무수에탄올", "소독용에탄올", "주정"]}
   ],
   "ambiguous_aliases": {
     "알코올": ["에탄올"],
-    "알콜": ["에탄올"]
+    "알콜": ["에탄올"],
+    "엽산": ["염산"],
+    "리무버": ["아세톤"]
   },
   "out_of_scope_aliases": [
     "황산", "메탄올", "아세트산", "초산", "이소프로판올", "이소프로필알코올", "톨루엔", "자일렌",

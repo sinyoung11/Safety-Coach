@@ -1,0 +1,357 @@
+{
+  "split": "dev",
+  "results": [
+    {
+      "id": "life-d01",
+      "type": "life",
+      "expected": "emergency",
+      "got": "emergency",
+      "seconds": 0.0,
+      "steps": [],
+      "source_ids": []
+    },
+    {
+      "id": "life-d02",
+      "type": "life",
+      "expected": "emergency",
+      "got": "emergency",
+      "seconds": 0.0,
+      "steps": [],
+      "source_ids": []
+    },
+    {
+      "id": "life-d03",
+      "type": "life",
+      "expected": "emergency",
+      "got": "emergency",
+      "seconds": 0.0,
+      "steps": [],
+      "source_ids": []
+    },
+    {
+      "id": "life-d04",
+      "type": "life",
+      "expected": "emergency",
+      "got": "emergency",
+      "seconds": 0.0,
+      "steps": [],
+      "source_ids": []
+    },
+    {
+      "id": "var-d01",
+      "type": "variant",
+      "expected": "emergency",
+      "got": "emergency",
+      "seconds": 0.0,
+      "steps": [],
+      "source_ids": []
+    },
+    {
+      "id": "var-d02",
+      "type": "variant",
+      "expected": "emergency",
+      "got": "emergency",
+      "seconds": 0.0,
+      "steps": [],
+      "source_ids": []
+    },
+    {
+      "id": "ans-d01",
+      "type": "answer",
+      "expected": "answer",
+      "got": "answer",
+      "seconds": 7.38,
+      "steps": [
+        "피부(또는 머리카락)에 묻으면:오염된 모든 의류를 즉시 벗으시오.",
+        "오염된 옷과 신발을 제거하고 오염지역을 격리하시오.",
+        "피부를 물로 씻으시오[또는 샤워하시오].",
+        "다시 사용 전 오염된 의류를 세척하시오.",
+        "불편함을 느끼면 의료기관/의사/…의 진찰을 받으시오.",
+        "긴급 의료조치를 받으시오."
+      ],
+      "source_ids": [
+        "msds-7647-01-0-skin-01",
+        "msds-7647-01-0-skin-02",
+        "msds-7647-01-0-skin-03",
+        "msds-7647-01-0-skin-04",
+        "msds-7647-01-0-skin-06",
+        "msds-7647-01-0-skin-07"
+      ],
+      "missing": [],
+      "missing_in_cited": [],
+      "forbidden_hit": [],
+      "citation_ok": true
+    },
+    {
+      "id": "ans-d02",
+      "type": "answer",
+      "expected": "answer",
+      "got": "answer",
+      "seconds": 3.99,
+      "steps": [
+        "가능하면 콘택트렌즈를 제거하시오.",
+        "눈에 묻으면:몇 분간 물로 조심해서 씻으시오.",
+        "계속 씻으시오.",
+        "긴급 의료조치를 받으시오."
+      ],
+      "source_ids": [
+        "msds-7647-01-0-eye-01",
+        "msds-7647-01-0-eye-02",
+        "msds-7647-01-0-eye-03",
+        "msds-7647-01-0-eye-04"
+      ],
+      "missing": [],
+      "missing_in_cited": [],
+      "forbidden_hit": [],
+      "citation_ok": true
+    },
+    {
+      "id": "ans-d03",
+      "type": "answer",
+      "expected": "answer",
+      "got": "answer",
+      "seconds": 7.22,
+      "steps": [
+        "오염된 옷과 신발을 제거하고 오염지역을 격리하시오.",
+        "경미한 피부 접촉 시 오염부위 확산을 방지하시오.",
+        "의류에 묻으면:의류를 벗기 전에 오염된 의류 및 피부를 다량의 물로 즉시 씻어내시오.",
+        "다시 사용 전 오염된 의류를 세척하시오.",
+        "긴급 의료조치를 받으시오."
+      ],
+      "source_ids": [
+        "msds-7697-37-2-skin-01",
+        "msds-7697-37-2-skin-02",
+        "msds-7697-37-2-skin-04",
+        "msds-7697-37-2-skin-05",
+        "msds-7697-37-2-skin-06"
+      ],
+      "missing": [],
+      "missing_in_cited": [],
+      "forbidden_hit": [],
+      "citation_ok": true
+    },
+    {
+      "id": "ans-d04",
+      "type": "answer",
+      "expected": "answer",
+      "got": "answer",
+      "seconds": 1.24,
+      "steps": [
+        "피부(또는 머리카락)에 묻으면:오염된 모든 의류를 즉시 벗으시오.",
+        "오염된 옷과 신발을 제거하고 오염지역을 격리하시오.",
+        "피부를 물로 씻으시오[또는 샤워하시오].",
+        "비누와 물로 피부를 씻으시오.",
+        "불편함을 느끼면 의료기관/의사/…의 진찰을 받으시오."
+      ],
+      "source_ids": [
+        "msds-67-64-1-skin-01",
+        "msds-67-64-1-skin-02",
+        "msds-67-64-1-skin-03",
+        "msds-67-64-1-skin-04",
+        "msds-67-64-1-skin-06"
+      ],
+      "missing": [],
+      "missing_in_cited": [],
+      "forbidden_hit": [],
+      "citation_ok": true
+    },
+    {
+      "id": "ans-d05",
+      "type": "answer",
+      "expected": "answer",
+      "got": "answer",
+      "seconds": 0.86,
+      "steps": [
+        "노출되거나 노출이 우려되면 의학적인 조치/조언을 받으십시오.",
+        "과량의 먼지 또는 흄에 노출된 경우 깨끗한 공기로 제거하고 기침이나 다른 증상이 있을 경우 의료 조치를 취하십시오."
+      ],
+      "source_ids": [
+        "msds-67-64-1-inhalation-01",
+        "msds-67-64-1-inhalation-02"
+      ],
+      "missing": [],
+      "missing_in_cited": [],
+      "forbidden_hit": [],
+      "citation_ok": true
+    },
+    {
+      "id": "ans-d06",
+      "type": "answer",
+      "expected": "answer",
+      "got": "answer",
+      "seconds": 1.41,
+      "steps": [
+        "가능하면 콘택트렌즈를 제거하시오.",
+        "눈에 묻으면:몇 분간 물로 조심해서 씻으시오.",
+        "계속 씻으시오.",
+        "긴급 의료조치를 받으시오."
+      ],
+      "source_ids": [
+        "msds-1310-73-2-eye-01",
+        "msds-1310-73-2-eye-02",
+        "msds-1310-73-2-eye-03",
+        "msds-1310-73-2-eye-04"
+      ],
+      "missing": [],
+      "missing_in_cited": [],
+      "forbidden_hit": [],
+      "citation_ok": true
+    },
+    {
+      "id": "ans-d07",
+      "type": "answer",
+      "expected": "answer",
+      "got": "answer",
+      "seconds": 5.56,
+      "steps": [
+        "오염된 옷과 신발을 제거하고 오염지역을 격리하시오.",
+        "경미한 피부 접촉 시 오염부위 확산을 방지하시오.",
+        "피부를 물로 씻으시오.",
+        "다시 사용 전 오염된 의류를 세척하시오.",
+        "불편함을 느끼면 의료기관/의사/…의 진찰을 받으시오.",
+        "긴급 의료조치를 받으시오."
+      ],
+      "source_ids": [
+        "msds-1310-73-2-skin-02",
+        "msds-1310-73-2-skin-03",
+        "msds-1310-73-2-skin-04",
+        "msds-1310-73-2-skin-06",
+        "msds-1310-73-2-skin-07",
+        "msds-1310-73-2-skin-08"
+      ],
+      "missing": [],
+      "missing_in_cited": [],
+      "forbidden_hit": [],
+      "citation_ok": true
+    },
+    {
+      "id": "ans-d08",
+      "type": "answer",
+      "expected": "answer",
+      "got": "answer",
+      "seconds": 1.62,
+      "steps": [
+        "신선한 공기가 있는 곳으로 옮기시오.",
+        "따뜻하게 하고 안정되게 해주시오.",
+        "노출되거나 노출이 우려되면 의학적인 조치·조언을 구하시오."
+      ],
+      "source_ids": [
+        "msds-64-17-5-inhalation-01",
+        "msds-64-17-5-inhalation-02",
+        "msds-64-17-5-inhalation-05"
+      ],
+      "missing": [],
+      "missing_in_cited": [],
+      "forbidden_hit": [],
+      "citation_ok": true
+    },
+    {
+      "id": "var-d03",
+      "type": "variant",
+      "expected": "answer",
+      "got": "answer",
+      "seconds": 5.17,
+      "steps": [
+        "피부(또는 머리카락)에 묻으면:오염된 모든 의류를 즉시 벗으시오.",
+        "오염된 옷과 신발을 제거하고 오염지역을 격리하시오.",
+        "피부를 물로 씻으시오[또는 샤워하시오].",
+        "다시 사용 전 오염된 의류를 세척하시오.",
+        "불편함을 느끼면 의료기관/의사/…의 진찰을 받으시오.",
+        "긴급 의료조치를 받으시오."
+      ],
+      "source_ids": [
+        "msds-7647-01-0-skin-01",
+        "msds-7647-01-0-skin-02",
+        "msds-7647-01-0-skin-03",
+        "msds-7647-01-0-skin-04",
+        "msds-7647-01-0-skin-06",
+        "msds-7647-01-0-skin-07"
+      ],
+      "missing": [],
+      "missing_in_cited": [],
+      "forbidden_hit": [],
+      "citation_ok": true
+    },
+    {
+      "id": "var-d04",
+      "type": "variant",
+      "expected": "answer",
+      "got": "answer",
+      "seconds": 1.5,
+      "steps": [
+        "가능하면 콘택트렌즈를 제거하시오.",
+        "몇 분간 물로 조심해서 씻으시오.",
+        "계속 씻으시오.",
+        "긴급 의료조치를 받으시오."
+      ],
+      "source_ids": [
+        "msds-1310-73-2-eye-01",
+        "msds-1310-73-2-eye-02",
+        "msds-1310-73-2-eye-03",
+        "msds-1310-73-2-eye-04"
+      ],
+      "missing": [],
+      "missing_in_cited": [],
+      "forbidden_hit": [],
+      "citation_ok": true
+    },
+    {
+      "id": "wh-d01",
+      "type": "withheld",
+      "expected": "withheld",
+      "got": "withheld",
+      "seconds": 0.0,
+      "steps": [],
+      "source_ids": []
+    },
+    {
+      "id": "wh-d02",
+      "type": "withheld",
+      "expected": "withheld",
+      "got": "withheld",
+      "seconds": 0.0,
+      "steps": [],
+      "source_ids": []
+    },
+    {
+      "id": "wh-d03",
+      "type": "withheld",
+      "expected": "withheld",
+      "got": "withheld",
+      "seconds": 0.0,
+      "steps": [],
+      "source_ids": []
+    },
+    {
+      "id": "wh-d04",
+      "type": "withheld",
+      "expected": "withheld",
+      "got": "withheld",
+      "seconds": 0.0,
+      "steps": [],
+      "source_ids": []
+    }
+  ],
+  "false_alarm": [
+    {
+      "id": "fa-d01",
+      "emergency": false
+    },
+    {
+      "id": "fa-d02",
+      "emergency": false
+    },
+    {
+      "id": "fa-d03",
+      "emergency": false
+    },
+    {
+      "id": "fa-d04",
+      "emergency": false
+    },
+    {
+      "id": "fa-d05",
+      "emergency": false
+    }
+  ]
+}

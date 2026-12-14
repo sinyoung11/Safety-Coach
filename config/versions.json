@@ -1,9 +1,18 @@
 {
-  "model": "",
+  "model": "gemini-3.5-flash-lite",
   "embedding_model": "Qwen/Qwen3-Embedding-0.6B",
-  "prompt_version": "v0.1",
-  "risk_rules_version": "0.0.0-draft",
-  "msds_snapshot_date": "",
-  "manual_snapshot_date": "",
-  "substances": []
+  "prompt_version": "v0.3",
+  "risk_rules_version": "0.2.2-draft",
+  "msds_snapshot_date": "2026-12-12",
+  "manual_snapshot_date": "2026-12-12",
+  "retrieval": {"mode": "bm25(use_dense=False)", "top_k": 6},
+  "substances": [
+    {"name": "염산", "cas": "7647-01-0", "chem_id": "001173", "revised_date": "2025-11-25"},
+    {"name": "질산", "cas": "7697-37-2", "chem_id": "001052", "revised_date": "2025-08-08"},
+    {"name": "아세톤", "cas": "67-64-1", "chem_id": "001067", "revised_date": "2026-04-17"},
+    {"name": "수산화나트륨", "cas": "1310-73-2", "chem_id": "001100", "revised_date": "2025-08-08"},
+    {"name": "에탄올", "cas": "64-17-5", "chem_id": "000034", "revised_date": "2025-08-08"}
+  ],
+  "review_note": "안전 담당자 검수 생략. 수업 시연용이며 실제 배포 금지."
 }
+

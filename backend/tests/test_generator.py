@@ -39,7 +39,8 @@ def test_unknown_source_id_withheld_after_retry():
     bad = {"steps": [{"text": "물로 씻으세요.", "source_ids": ["ZZZ-99"]}]}
     llm = fake(bad)
     r = make_answer("q", EVID, llm=llm)
-    assert r["status"] == "withheld" and len(llm.calls) == 2
+    assert r["status"] == "withheld" and len(llm.calls) == 3   # 최초 1회 + 재시도 2회
+
 
 
 def test_second_try_succeeds():
@@ -74,3 +75,29 @@ def test_retry_prompt_contains_feedback():
     llm = fake(bad, GOOD)
     r = make_answer("q", EVID, llm=llm)
     assert r["status"] == "ok" and "거부" in llm.calls[1]
+
+def test_reuse_sentence_is_removed():
+    import json
+    ev = [
+        {"source_id": "A-01", "text": "피부를 물로 씻으시오.", "route": "skin", "order": 1},
+        {"source_id": "A-02", "text": "다시 사용 전 오염된 의류를 세척하시오.", "route": "skin", "order": 2},
+    ]
+    out = json.dumps({"steps": [
+        {"text": "피부를 물로 씻으시오.", "source_ids": ["A-01"]},
+        {"text": "다시 사용 전 오염된 의류를 세척하시오.", "source_ids": ["A-02"]},
+    ]}, ensure_ascii=False)
+    r = make_answer("q", ev, llm=lambda s, u: out)
+    assert r["status"] == "ok"
+    assert [s["source_ids"] for s in r["steps"]] == [["A-01"]]
+
+def test_fallback_when_llm_unavailable():
+    from app.generation.generator import LLMUnavailable
+    ev = [{"source_id": "A-01", "text": "피부를 물로 씻으시오.", "route": "skin", "order": 1}]
+
+    def llm(system, user):
+        raise LLMUnavailable("503")
+
+    r = make_answer("q", ev, llm=llm)
+    assert r["status"] == "ok" and r.get("fallback") is True
+    assert r["steps"][0]["source_ids"] == ["A-01"]
+
